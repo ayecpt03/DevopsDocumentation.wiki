@@ -1,15 +1,14 @@
 # Linux Commands: Comprehensive Guide
 This README provides a broad overview of essential and useful Linux commands, categorized for various tasks, including system navigation, file management, system monitoring, network management, disk management, and more.<br/>
 
-## Navigation
-pwd: Prints the current working directory.<br/>
+## Navigation 
+pwd: Prints the current working directory.    
 ls [options] [path]: Lists files and directories.<br/>
 ls -l: Long format.<br/>
 ls -a: Includes hidden files.<br/>
 cd [directory]: Changes the current directory.<br/>
 pushd [directory]: Adds a directory to the stack and changes to it.<br/>
 popd: Pops the top directory from the stack and changes to it.<br/>
-
 ## File and Directory Operations
 cp [source] [destination]: Copies files or directories.<br/>
 mv [source] [destination]: Moves or renames files or directories.<br/>
@@ -148,4 +147,3 @@ zip [archive.zip] [files]: Creates a zip archive.<br/>
 unzip [archive.zip]: Extracts a zip archive.<br/>
 crontab -e: Edits the cron table for scheduling tasks.<br/>
 at [time]: Schedules a command to run at a specified time.<br/>
-`code`
