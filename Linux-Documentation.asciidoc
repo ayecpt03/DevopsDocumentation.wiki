@@ -1,4 +1,4 @@
-`**# Linux Commands: Comprehensive Guide**`
+Linux Commands: Comprehensive Guide**
 This README provides a broad overview of essential and useful Linux commands, categorized for various tasks, including system navigation, file management, system monitoring, network management, disk management, and more.
 
 **## Navigation**
