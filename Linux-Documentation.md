@@ -2,7 +2,7 @@
 This README provides a broad overview of essential and useful Linux commands, categorized for various tasks, including system navigation, file management, system monitoring, network management, disk management, and more.<br/>
 
 ## Navigation 
-pwd: Prints the current working directory.<br/>  
+pwd: Prints the current working directory.  
 ls [options] [path]: Lists files and directories.<br/>
 ls -l: Long format.<br/>
 ls -a: Includes hidden files.<br/>
