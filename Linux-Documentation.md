@@ -148,3 +148,4 @@ zip [archive.zip] [files]: Creates a zip archive.<br/>
 unzip [archive.zip]: Extracts a zip archive.<br/>
 crontab -e: Edits the cron table for scheduling tasks.<br/>
 at [time]: Schedules a command to run at a specified time.<br/>
+`code`
