@@ -1,9 +1,11 @@
-1. Azure Overview <br/>
-Azure Portal: The web-based interface for managing Azure resources and services. <br/>
-Azure CLI: Command-line interface for managing Azure resources. <br/>
-Azure PowerShell: PowerShell module for managing Azure resources. <br/>
-2. Core Services <br/>
-Compute <br/>
+## 1. Azure Overview <br/>
+**Azure Portal**:The web-based interface for managing Azure resources and services. <br/>
+portal.azure.com <br/>
+**Azure CLI:** Command-line interface for managing Azure resources. <br/>
+https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-windows?tabs=winget <br/>
+**Azure PowerShell:** PowerShell module for managing Azure resources. <br/>
+## 2. Core Services <br/>
+### Compute <br/>
 Azure Virtual Machines (VMs): Scalable computing resources that provide on-demand access to virtualized servers. <br/>
 Azure App Services: Platform for hosting web apps, RESTful APIs, and mobile backends. <br/>
 Azure Functions: Serverless compute service for running event-driven code. <br/>
