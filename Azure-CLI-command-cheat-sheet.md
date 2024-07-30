@@ -46,10 +46,13 @@ az disk delete --resource-group [rg-name] --name [disk-name]: Deletes a managed 
 az disk show --resource-group [rg-name] --name [disk-name]: Shows details of a managed disk.<br/>
 az disk update --resource-group [rg-name] --name [disk-name] --size-gb [size]: Updates the size of a managed disk.<br/>
 ### Examples: Disk update
-1. Shutdown server <br/>
-2. Create a snapshot <br/>
+1. Shutdown server <br/> az vm deallocate--subscription --resource-group --name 
+
+2. Create a snapshot <br/> az snapshot create --name --source --resource-group --subscription --incremental false
+
 3. Increase disk <br/> az disk update --resource-group [rg-name] --name [disk-name] --size-gb [size]
-4. Power on server <br/>
+4. Power on server <br/> az vm start --name --resource-group  --subscription 
+
 
 az vm disk attach --resource-group [rg-name] --vm-name [vm-name] --disk [disk-name]: Attaches a managed disk to a virtual machine.<br/>
 az vm disk detach --resource-group [rg-name] --vm-name [vm-name] --disk [disk-name]: Detaches a managed disk from a virtual machine.<br/>
