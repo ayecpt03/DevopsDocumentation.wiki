@@ -7,31 +7,29 @@ https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-windows?tabs=winge
 ## 2. Core Services <br/>
 ### Compute <br/>
 Azure Virtual Machines (VMs): Scalable computing resources that provide on-demand access to virtualized servers. <br/>
-Azure App Services: Platform for hosting web apps, RESTful APIs, and mobile backends. <br/>
-Azure Functions: Serverless compute service for running event-driven code. <br/>
 Azure Kubernetes Service (AKS): Managed Kubernetes service for container orchestration. <br/>
-Azure Container Instances (ACI): Service for running containers without needing to manage the underlying infrastructure. <br/>
-Storage <br/>
+
+### Storage <br/>
 Azure Blob Storage: Object storage for unstructured data such as text or binary data. <br/>
 Azure Disk Storage: Managed disks for VM storage with various performance tiers. <br/>
 Azure Files: Fully managed file shares in the cloud that are accessible via SMB. <br/>
 Azure Table Storage: NoSQL key-value storage for large amounts of data. <br/>
 Azure Queue Storage: Messaging service for asynchronous communication between applications. <br/>
-Networking <br/>
+### Networking <br/>
 Azure Virtual Network (VNet): Private network for securely connecting Azure resources. <br/>
 Azure Load Balancer: Distributes incoming network traffic across multiple servers. <br/>
 Azure Application Gateway: Application-level load balancing with built-in firewall capabilities. <br/>
 Azure VPN Gateway: Establishes secure, cross-premises connectivity. <br/>
 Azure ExpressRoute: Dedicated private connection between Azure data centers and on-premises infrastructure. <br/>
-Database <br/>
+### Database <br/>
 Azure SQL Database: Fully managed relational database service based on SQL Server. <br/>
 Azure Cosmos DB: Globally distributed NoSQL database service with multiple APIs. <br/>
 Azure Database for PostgreSQL/MySQL: Managed database services for PostgreSQL and MySQL. <br/>
 Azure SQL Managed Instance: Managed instance of SQL Server with full SQL Server compatibility. <br/>
-3. Identity and Access Management <br/>
+## 3. Identity and Access Management <br/>
 Azure Active Directory (AAD): Identity and access management service for authentication and authorization. <br/>
 Azure Role-Based Access Control (RBAC): Fine-grained access control to Azure resources. <br/>
-4. DevOps and CI/CD <br/>
+## 4. DevOps and CI/CD <br/>
 Azure DevOps: Suite of development tools for version control, project management, and CI/CD pipelines. <br/>
 GitHub Actions: CI/CD and automation workflows integrated with GitHub repositories. <br/>
 5. Monitoring and Management <br/>
