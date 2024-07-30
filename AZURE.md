@@ -32,22 +32,22 @@ Azure Role-Based Access Control (RBAC): Fine-grained access control to Azure res
 ## 4. DevOps and CI/CD <br/>
 Azure DevOps: Suite of development tools for version control, project management, and CI/CD pipelines. <br/>
 GitHub Actions: CI/CD and automation workflows integrated with GitHub repositories. <br/>
-5. Monitoring and Management <br/>
+## 5. Monitoring and Management <br/>
 Azure Monitor: Service for collecting, analyzing, and acting on telemetry data from Azure and on-premises environments. <br/>
 Azure Log Analytics: Tool for querying and analyzing log data. <br/>
 Azure Security Center: Unified security management and advanced threat protection. <br/>
-6. Infrastructure as Code (IaC) <br/>
+## 6. Infrastructure as Code (IaC) <br/>
 Azure Resource Manager (ARM) Templates: JSON-based templates for deploying and managing Azure resources. <br/>
 Terraform: Open-source tool for building, changing, and versioning infrastructure using code. <br/>
-7. Backup and Disaster Recovery <br/>
+## 7. Backup and Disaster Recovery <br/>
 Azure Backup: Service for backing up and recovering data in the cloud. <br/>
 Azure Site Recovery: Service for disaster recovery and business continuity. <br/>
-8. Serverless Computing <br/>
+## 8. Serverless Computing <br/>
 Azure Logic Apps: Service for automating workflows and integrating apps and data. <br/>
 Azure Event Grid: Event routing service for building event-based architectures. <br/>
-9. Security <br/>
+## 9. Security <br/>
 Azure Key Vault: Service for managing secrets, encryption keys, and certificates. <br/>
 Azure Policy: Tool for enforcing organizational standards and assessing compliance. <br/>
-10. Cost Management <br/>
+## 10. Cost Management <br/>
 Azure Cost Management and Billing: Tools for tracking and managing cloud spending and usage. <br/>
 Understanding these fundamentals will give you a solid foundation for working with Azure and managing cloud resources effectively. <br/>
