@@ -2,22 +2,22 @@ Skill Assessment <br/>
 1. Linux - Important Concepts/Fundamentals <br/>
 1.1 Operating System Basics <br/>
 Concepts: Explain the Linux file system hierarchy (e.g., /etc, /var, /home). <br/>
-/: The root directory, serving as the top-level directory for the entire file system.
-/bin: Contains essential system binaries needed for basic command-line operations.
-/boot: Stores files required for the boot process, including the kernel and boot loader.
-/dev: Holds device files representing hardware devices and virtual devices.
-/etc: Contains system-wide configuration files and settings.
-/home: User directories for personal files and configurations.
-/lib and /lib64: Contains shared libraries needed by system binaries and applications.
-/media: Mount point for removable media like USB drives and CD-ROMs.
-/mnt: Temporary mount point for file systems during manual mounting.
-/opt: Directory for optional and third-party software packages and applications.
-/proc: Virtual file system providing process and kernel information.
-/root: Home directory for the root user (superuser).
-/sbin: Contains system binaries for administrative and maintenance tasks.
-/srv: Holds data for services provided by the system, like web and FTP servers.
-/tmp: Directory for temporary files created by system processes and applications.
-/var: Contains variable data files, such as logs, mail spools, and databases.
+/: The root directory, serving as the top-level directory for the entire file system. <br/>
+/bin: Contains essential system binaries needed for basic command-line operations. <br/>
+/boot: Stores files required for the boot process, including the kernel and boot loader. <br/>
+/dev: Holds device files representing hardware devices and virtual devices. <br/>
+/etc: Contains system-wide configuration files and settings. <br/>
+/home: User directories for personal files and configurations. <br/>
+/lib and /lib64: Contains shared libraries needed by system binaries and applications. <br/>
+/media: Mount point for removable media like USB drives and CD-ROMs. <br/>
+/mnt: Temporary mount point for file systems during manual mounting. <br/>
+/opt: Directory for optional and third-party software packages and applications. <br/>
+/proc: Virtual file system providing process and kernel information. <br/>
+/root: Home directory for the root user (superuser). <br/>
+/sbin: Contains system binaries for administrative and maintenance tasks. <br/>
+/srv: Holds data for services provided by the system, like web and FTP servers. <br/>
+/tmp: Directory for temporary files created by system processes and applications. <br/>
+/var: Contains variable data files, such as logs, mail spools, and databases. <br/>
 Commands: Describe and demonstrate basic commands (ls, cd, cp, mv, rm, chmod, chown). <br/>
 File Permissions: Explain file permissions and how to modify them (chmod, chown). <br/>
 1.2 System Management <br/>
