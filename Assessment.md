@@ -26,8 +26,8 @@ Processes: Describe how to view and manage processes (ps, top, kill, htop). <br/
 Configuration: Explain how to configure network interfaces (ip, ifconfig, nmcli). <br/>
 Troubleshooting: Describe how to use network troubleshooting tools (ping, netstat, traceroute, curl). <br/>
 ### 1.6 Package Management <br/>
-### 1.7 Tools: Describe how to manage packages using apt, yum, or dnf. <br/>
-### 1.7 Repositories: Explain how to add and manage repositories. <br/>
+Tools: Describe how to manage packages using apt, yum, or dnf. <br/>
+Repositories: Explain how to add and manage repositories. <br/>
 ## 2. Azure <br/>
 2.1 Identity and Access Management (IAM) <br/>
 Concepts: Explain the role of Azure Active Directory (AAD) and its components. <br/>
