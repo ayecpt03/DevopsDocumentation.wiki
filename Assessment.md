@@ -1,6 +1,6 @@
 # Skill Assessment <br/>
 ## 1. Linux - Important Concepts/Fundamentals <br/>
-### 1.1 Concepts: Explain the Linux file system hierarchy (e.g., /etc, /var, /home). <br/>
+### 1.1 Concepts: Explain the Linux file system hierarchy (e.g., /etc, /var, /home). - 100% <br/>
 **/:** The root directory, serving as the top-level directory for the entire file system. <br/>
 **/bin:** Contains essential system binaries needed for basic command-line operations. <br/>
 **/boot:** Stores files required for the boot process, including the kernel and boot loader. <br/>
@@ -17,15 +17,17 @@
 **/srv:** Holds data for services provided by the system, like web and FTP servers. <br/>
 **/tmp:** Directory for temporary files created by system processes and applications. <br/>
 **/var:** Contains variable data files, such as logs, mail spools, and databases. <br/>
-### 1.2 Commands: Describe and demonstrate basic commands (ls, cd, cp, mv, rm, chmod, chown). <br/>
-### 1.3 File Permissions: Explain file permissions and how to modify them (chmod, chown). <br/>
-### 1.4 System Management <br/>
-Services: Explain how to manage services using systemctl (start, stop, restart, enable, disable). <br/>
-Processes: Describe how to view and manage processes (ps, top, kill, htop). <br/>
+### 1.2 Commands: Describe and demonstrate basic commands (ls, cd, cp, mv, rm, chmod, chown). -100% <br/>
+### 1.3 File Permissions: Explain file permissions and how to modify them (chmod, chown). -100% <br/>
+### 1.4 System Management - 100%  <br/> 
+Services: Explain how to manage services using systemctl (start, stop, restart, enable, disable).<br/>
+Processes: Describe how to view and manage processes (ps, top, kill). <br/>
 ### 1.5 Networking <br/>
 Configuration: Explain how to configure network interfaces (ip, ifconfig, nmcli). <br/>
-Troubleshooting: Describe how to use network troubleshooting tools (ping, netstat, traceroute, curl). <br/>
-### 1.6 Package Management <br/>
+Review ip, ifconfig, nmcli  <br/>
+Troubleshooting: Describe how to use network troubleshooting tools (ping, netstat, traceroute, curl)  <br/>.
+Review ping, netstat, traceroute, cur <br/>
+### 1.6 Package Management - 100%  <br/>
 Tools: Describe how to manage packages using apt, yum, or dnf. <br/>
 Repositories: Explain how to add and manage repositories. <br/>
 ## 2. Azure <br/>
