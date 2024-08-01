@@ -24,8 +24,8 @@ Services: Explain how to manage services using systemctl (start, stop, restart, 
 Processes: Describe how to view and manage processes (ps, top, kill). <br/>
 ### 1.5 Networking <br/>
 Configuration: Explain how to configure network interfaces (ip, ifconfig, nmcli). <br/>
-Review ip, ifconfig, nmcli  <br/>
-Troubleshooting: Describe how to use network troubleshooting tools (ping, netstat, traceroute, curl)  <br/>.
+Review ip, ifconfig, nmcli - Check for the best use case  <br/>
+Troubleshooting: Describe how to use network troubleshooting tools (ping, netstat, traceroute, curl)  - Check for the best use case <br/>.
 Review ping, netstat, traceroute, cur <br/>
 ### 1.6 Package Management - 100%  <br/>
 Tools: Describe how to manage packages using apt, yum, or dnf. <br/>
