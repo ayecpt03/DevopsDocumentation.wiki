@@ -1,5 +1,5 @@
 # Skill Assessment <br/>
-## 1. Linux - Important Concepts/Fundamentals <br/>
+## 1. Linux <br/>
 ## 2. Azure <br/>
 ## 3. Git <br/>
 ## 4. Terraform <br/>
