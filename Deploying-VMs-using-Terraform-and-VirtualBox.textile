@@ -1,0 +1,13 @@
+This page is created to document steps on how to use terraform and deploy VMs on virtual box
+
+Requirement:
+Download Terraform - https://releases.hashicorp.com/terraform/1.9.4/terraform_1.9.4_windows_amd64.zip (x64)
+Download Virtual box - https://download.virtualbox.org/virtualbox/7.0.20/VirtualBox-7.0.20-163906-Win.exe 
+Download ISO file - 
+Reference: 
+https://www.roksblog.de/terraform-virtualbox-provider-terrafarm/  
+- https://github.com/r0k5t4r/tf-vbox?ref=roksblog.de ( Github link ) 
+
+
+
+
