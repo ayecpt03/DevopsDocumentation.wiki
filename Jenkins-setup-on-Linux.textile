@@ -1,0 +1,22 @@
+Setup Jenkins on a Linux VM
+
+Requirement:
+256 MB of RAM
+5 GB of drive
+
+Note: Increase as needed
+
+
+1. Install Java 17 / 21
+2. sudo wget -O /etc/yum.repos.d/jenkins.repo https://pkg.jenkins.io/redhat-stable/jenkins.repo
+3. sudo rpm --import https://pkg.jenkins.io/redhat-stable/jenkins.io.key
+4. sudo yum install jenkins
+5. sudo systemctl start jenkins
+6. sudo systemctl enable jenkins
+
+Jenkins should now be accessible via a web browser at http://<your_server_IP>:8080. Replace <your_server_IP> with the IP address of your server.
+When you access Jenkins for the first time, you will be prompted to enter an initial admin password. This password is located in the /var/lib/jenkins/secrets/initialAdminPassword file on your server. Copy this password and paste it into the prompt in the web browser.
+
+Reference: 
+https://medium.com/@adarsh-d/how-to-install-jenkins-on-rhel-a-step-by-step-guide-8ca633a41c21
+https://www.jenkins.io/doc/book/installing/linux/
