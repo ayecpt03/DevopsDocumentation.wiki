@@ -1,0 +1,146 @@
+Install Prerequisites
+Install VirtualBox
+
+Download VirtualBox for Windows from the VirtualBox download page.
+Run the installer and follow the prompts to complete the installation.
+Install Terraform
+
+Download Terraform for Windows from the Terraform download page.
+Extract the downloaded zip file to a directory (e.g., C:\terraform).
+Add the directory containing terraform.exe to your system's PATH environment variable:
+Open Control Panel > System and Security > System > Advanced system settings.
+Click on "Environment Variables."
+Under "System variables," find the Path variable, select it, and click "Edit."
+Click "New" and add the path to the directory where terraform.exe is located.
+Click "OK" to save and close the dialogs.
+Install the Terraform Provider for VirtualBox
+
+The VirtualBox provider is a plugin that Terraform uses to interact with VirtualBox. You don't need to manually download this plugin; Terraform will handle it during initialization.
+2. Set Up Terraform Configuration
+Create a Directory for Your Terraform Project
+
+Open a Command Prompt or PowerShell and create a new directory for your Terraform project:
+
+powershell
+Copy code
+mkdir terraform-virtualbox
+cd terraform-virtualbox
+Create the Terraform Configuration Files
+
+Create main.tf:
+
+hcl
+Copy code
+provider "virtualbox" {
+  # Optional configuration, such as setting a custom VBoxManage path
+}
+
+resource "virtualbox_vm" "example" {
+  name   = "terraform-example-vm"
+  image  = "ubuntu/bionic64"  # You can use a valid box name or an image ID
+  cpus   = 2
+  memory = 1024
+
+  network_interface {
+    network = "default"
+    adapter = 1
+  }
+
+  storage_controller {
+    name = "IDE Controller"
+    type = "piix4"
+  }
+
+  disk {
+    size = 10240  # Size in MB
+  }
+
+  boot_order = ["disk"]
+
+  provisioner "file" {
+    source      = "localfile.txt"
+    destination = "/tmp/remote_file.txt"
+  }
+}
+Create variables.tf (optional):
+
+hcl
+Copy code
+variable "vm_name" {
+  description = "Name of the VM"
+  type        = string
+  default     = "terraform-example-vm"
+}
+
+variable "vm_memory" {
+  description = "Memory allocated to the VM (in MB)"
+  type        = number
+  default     = 1024
+}
+
+variable "vm_cpus" {
+  description = "Number of CPUs allocated to the VM"
+  type        = number
+  default     = 2
+}
+Create outputs.tf (optional):
+
+hcl
+Copy code
+output "vm_name" {
+  value = virtualbox_vm.example.name
+}
+
+output "vm_ip" {
+  value = virtualbox_vm.example.network_interface.0.ipv4_address
+}
+3. Initialize and Apply Configuration
+Open Command Prompt or PowerShell
+
+Navigate to your Terraform project directory:
+
+powershell
+Copy code
+cd path\to\terraform-virtualbox
+Initialize Terraform
+
+Run the following command to initialize Terraform and download the VirtualBox provider plugin:
+
+powershell
+Copy code
+terraform init
+Review the Configuration
+
+Check what changes will be made by Terraform:
+
+powershell
+Copy code
+terraform plan
+Apply the Configuration
+
+Create the VM by applying the configuration:
+
+powershell
+Copy code
+terraform apply
+Confirm the action by typing yes when prompted.
+
+4. Verify the VM Creation
+Open VirtualBox to verify that the VM has been created as specified in your Terraform configuration. You should see your VM listed there, and you can start it to check its status.
+
+5. Manage the VM
+To Destroy the VM:
+
+powershell
+Copy code
+terraform destroy
+Confirm by typing yes when prompted.
+
+To Update the VM:
+
+Modify your Terraform configuration files and then run terraform apply to apply the updates.
+
+6. Additional Configuration
+Network Configuration: Adjust network settings if needed, such as setting up NAT or Bridged Adapter.
+Provisioners: Use provisioners to run scripts or upload files to the VM after creation.
+By following these steps, you should be able to successfully create and manage VirtualBox VMs using Terraform on a Windows system.
